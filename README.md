@@ -19,7 +19,8 @@ $ packer validate module/ubuntu-linux-24-04/virtualbox/amd64/server/vagrant.pkr.
 # Build VM image using Packer template.
 
 $ packer build --force module/ubuntu-linux-24-04/virtualbox/amd64/server/vagrant.pkr.hcl
-```
+
 
 ## Get support
 - [Issues](https://github.com/GKSDV/packer/issues)
+```
